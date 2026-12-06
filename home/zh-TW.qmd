@@ -6,8 +6,15 @@ title: "ISAC One Gateway"
 
 ISAC One Gateway 是 Team Yadokari 的專案。Team Yadokari 榮獲 2026 年台灣總統盃黑客松國際組「卓越團隊」殊榮。
 
+## 典禮直播
+
+典禮將於 **2026年12月13日（星期日）14:00至14:58（台灣時間）** 舉行。
+
+歡迎透過 **Facebook 及 YouTube** 觀看典禮直播。
+
 ## 新聞稿
 
+- [2026總統盃黑客松國際松卓越團隊出爐 全球跨域實踐數位共好](https://moda.gov.tw/press/press-releases/21524)
 - [Un doctorant de l'ENAP parmi les lauréats du Presidential Hackathon 2026 à Taïwan](https://enap.ca/nouvelles/doctorant-enap-parmi-laureats-presidential-hackathon-2026-a-taiwan) by École nationale d'administration publique
 - [「高齢者向けAI」を開発した国際チームが台湾総統杯ハッカソンで優秀賞を受賞しました](https://www.tmig.or.jp/research/news/nid00001574.html) by 東京都健康長寿医療センター研究所
 

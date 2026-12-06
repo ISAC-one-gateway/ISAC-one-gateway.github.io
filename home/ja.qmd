@@ -6,8 +6,15 @@ title: "ISAC One Gateway"
 
 ISAC One Gatewayは、2026 台湾総統杯ハッカソン国際トラックの優秀チームから誕生したプロジェクトです。
 
+## 式典ライブ配信
+
+式典は、**2026年12月13日（日）15:00～15:58（日本時間）**に開催されます。
+
+当日の様子は、**FacebookおよびYouTube**でライブ配信いたします。
+
 ## プレスリリース
 
+- [Teams of Excellence Named for Taiwan Presidential Hackathon 2026, Advancing Digital Inclusion Through Global Collaboration and Innovation](https://moda.gov.tw/en/press/press-releases/21524)
 - [Un doctorant de l'ENAP parmi les lauréats du Presidential Hackathon 2026 à Taïwan](https://enap.ca/nouvelles/doctorant-enap-parmi-laureats-presidential-hackathon-2026-a-taiwan) by École nationale d'administration publique
 - [「高齢者向けAI」を開発した国際チームが台湾総統杯ハッカソンで優秀賞を受賞しました](https://www.tmig.or.jp/research/news/nid00001574.html) by 東京都健康長寿医療センター研究所
 

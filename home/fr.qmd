@@ -6,8 +6,15 @@ title: "ISAC One Gateway"
 
 ISAC One Gateway est un projet de Team Yadokari, lauréate du prix Team of Excellence dans la catégorie internationale du Taiwan Presidential Hackathon 2026.
 
+## Cérémonie en direct
+
+La cérémonie aura lieu le 13 décembre 2026, de 1 h 00 à 1 h 58 (heure du Québec, EST).
+
+Suivez la cérémonie en direct sur **Facebook et YouTube**.
+
 ## Communiqués de presse
 
+- [Teams of Excellence Named for Taiwan Presidential Hackathon 2026, Advancing Digital Inclusion Through Global Collaboration and Innovation](https://moda.gov.tw/en/press/press-releases/21524)
 - [Un doctorant de l'ENAP parmi les lauréats du Presidential Hackathon 2026 à Taïwan](https://enap.ca/nouvelles/doctorant-enap-parmi-laureats-presidential-hackathon-2026-a-taiwan) by École nationale d'administration publique
 - [「高齢者向けAI」を開発した国際チームが台湾総統杯ハッカソンで優秀賞を受賞しました](https://www.tmig.or.jp/research/news/nid00001574.html) by 東京都健康長寿医療センター研究所
 
