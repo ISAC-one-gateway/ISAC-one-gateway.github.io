@@ -12,6 +12,16 @@ ISAC One Gatewayは、2026 台湾総統杯ハッカソン国際トラックの�
 
 当日の様子は、**FacebookおよびYouTube**でライブ配信いたします。
 
+English Livestream
+
+- Ministry of Digital Affairs Official YouTube Channel
+- [https://youtube.com/live/uJbmd1CIS88](https://youtube.com/live/uJbmd1CIS88)
+
+Chinese Livestream
+
+- Presidential Hackathon Official YouTube Channel
+- [https://youtube.com/live/vXH8_ausmsY](https://youtube.com/live/vXH8_ausmsY)
+
 ## プレスリリース
 
 - [Teams of Excellence Named for Taiwan Presidential Hackathon 2026, Advancing Digital Inclusion Through Global Collaboration and Innovation](https://moda.gov.tw/en/press/press-releases/21524)
